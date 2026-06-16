@@ -10,9 +10,6 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class EmployeeworkdaysApplicationTests {
 
-	@Test
-	void contextLoads() {
-	}
 
 	@Test
 	void hourlyEmployeeShouldAccumulateVacation() {
